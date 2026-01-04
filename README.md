@@ -1,46 +1,92 @@
-# composition-app
+# Vue 3 Pokemons & TanStack Query Guide
 
-This template should help get you started developing with Vue 3 in Vite.
+Este proyecto es una aplicación moderna de Vue 3 construida con **TypeScript** y **Vite**, enfocada en el manejo eficiente de datos utilizando **TanStack Query (Vue Query)**. Incluye ejemplos prácticos de consumo de APIs externas (PokéAPI) y una mini-API local para ejercicios CRUD.
 
-## Recommended IDE Setup
+## 🚀 Características
 
-[VSCode](https://code.visualstudio.com/) + [Volar](https://marketplace.visualstudio.com/items?itemName=Vue.volar) (and disable Vetur) + [TypeScript Vue Plugin (Volar)](https://marketplace.visualstudio.com/items?itemName=Vue.vscode-typescript-vue-plugin).
+- **Vue 3 (Composition API)**: Uso de patrones modernos y reactividad nativa.
+- **TanStack Query v5**: Implementación de fetching, caching, sincronización de estado y mutaciones.
+- **TypeScript**: Tipado estricto para una mejor experiencia de desarrollo y robustez.
+- **JSON Server**: Backend local para simular persistencia de datos (Todos).
+- **Vue Router**: Sistema de navegación robusto y organizado por módulos.
+- **Axios**: Cliente HTTP para las peticiones al backend.
 
-## Type Support for `.vue` Imports in TS
+## 🛠️ Tecnologías Utilizadas
 
-TypeScript cannot handle type information for `.vue` imports by default, so we replace the `tsc` CLI with `vue-tsc` for type checking. In editors, we need [TypeScript Vue Plugin (Volar)](https://marketplace.visualstudio.com/items?itemName=Vue.vscode-typescript-vue-plugin) to make the TypeScript language service aware of `.vue` types.
+- [Vue.js 3](https://vuejs.org/)
+- [Vite](https://vitejs.dev/)
+- [TypeScript](https://www.typescriptlang.org/)
+- [TanStack Query](https://tanstack.com/query/latest)
+- [Axios](https://axios-http.com/)
+- [JSON Server](https://github.com/typicode/json-server)
 
-If the standalone TypeScript plugin doesn't feel fast enough to you, Volar has also implemented a [Take Over Mode](https://github.com/johnsoncodehk/volar/discussions/471#discussioncomment-1361669) that is more performant. You can enable it by the following steps:
+## 📋 Requisitos Previos
 
-1. Disable the built-in TypeScript Extension
-    1) Run `Extensions: Show Built-in Extensions` from VSCode's command palette
-    2) Find `TypeScript and JavaScript Language Features`, right click and select `Disable (Workspace)`
-2. Reload the VSCode window by running `Developer: Reload Window` from the command palette.
+- [Node.js](https://nodejs.org/) (Versión 18 o superior recomendada)
+- [NPM](https://www.npmjs.com/) o [Yarn](https://yarnpkg.com/)
 
-## Customize configuration
+## 🔧 Instalación
 
-See [Vite Configuration Reference](https://vitejs.dev/config/).
+1. Clona el repositorio:
 
-## Project Setup
+   ```bash
+   git clone <url-del-repositorio>
+   ```
 
-```sh
-npm install
+2. Entra al directorio del proyecto:
+
+   ```bash
+   cd vue-ts-pokemon
+   ```
+
+3. Instala las dependencias:
+   ```bash
+   npm install
+   ```
+
+## 🚀 Cómo Levantar el Proyecto
+
+Para que la aplicación funcione correctamente, necesitas levantar tanto el backend local como el servidor de desarrollo de Vite.
+
+### 1. Levantar el Backend Local (JSON Server)
+
+Este proyecto utiliza `db.json` como base de datos local. Debes ejecutar el siguiente comando en una terminal:
+
+```bash
+npm run backend
 ```
 
-### Compile and Hot-Reload for Development
+_Esto iniciará un servidor en `http://localhost:3001`._
 
-```sh
+### 2. Levantar el Servidor de Desarrollo (Vite)
+
+En otra terminal, ejecuta el servidor de Vue:
+
+```bash
 npm run dev
 ```
 
-### Type-Check, Compile and Minify for Production
+_Por defecto, la aplicación estará disponible en `http://localhost:5173`._
 
-```sh
-npm run build
-```
+## 📜 Scripts Disponibles
 
-### Lint with [ESLint](https://eslint.org/)
+| Script               | Descripción                                                             |
+| :------------------- | :---------------------------------------------------------------------- |
+| `npm run dev`        | Inicia el servidor de desarrollo de Vite.                               |
+| `npm run backend`    | Levanta el servidor local de JSON Server (`db.json`) en el puerto 3001. |
+| `npm run build`      | Compila el proyecto para producción.                                    |
+| `npm run lint`       | Ejecuta el linter (ESLint) para corregir errores de estilo.             |
+| `npm run type-check` | Verifica que no haya errores de TypeScript.                             |
+| `npm run format`     | Aplica el formato de Prettier a todo el código fuente.                  |
 
-```sh
-npm run lint
-```
+## 📁 Estructura del Proyecto
+
+- `src/pokemons`: Módulo dedicado a la visualización y búsqueda de Pokémons.
+- `src/tanstack-guide`: Guía práctica y ejemplos de implementación de TanStack Query.
+- `src/api`: Configuración de instancias de Axios.
+- `src/interfaces`: Definiciones de tipos y contratos de datos.
+- `db.json`: Archivo de base de datos para el servidor local.
+
+---
+
+Proyecto desarrollado como parte del curso de Vue.js con TypeScript.

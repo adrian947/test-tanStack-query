@@ -1,0 +1,114 @@
+{
+  "todos": [
+    {
+      "id": "1",
+      "title": "Aprender Vue 3",
+      "completed": true
+    },
+    {
+      "id": "2",
+      "title": "Dominar TanStack Query",
+      "completed": false
+    },
+    {
+      "id": "3",
+      "title": "Implementar JSON Server",
+      "completed": false
+    },
+    {
+      "id": "4",
+      "title": "Configurar Vite",
+      "completed": true
+    },
+    {
+      "id": "6",
+      "title": "Manejar estado global",
+      "completed": false
+    },
+    {
+      "id": "7",
+      "title": "Integrar PrimeVue",
+      "completed": false
+    },
+    {
+      "id": "8",
+      "title": "Crear componentes reutilizables",
+      "completed": false
+    },
+    {
+      "id": "9",
+      "title": "Consumir APIs REST",
+      "completed": true
+    },
+    {
+      "id": "10",
+      "title": "Implementar autenticación",
+      "completed": false
+    },
+    {
+      "id": "11",
+      "title": "Manejar rutas con Vue Router",
+      "completed": true
+    },
+    {
+      "id": "12",
+      "title": "Optimizar performance",
+      "completed": false
+    },
+    {
+      "id": "13",
+      "title": "Escribir tests unitarios",
+      "completed": false
+    },
+    {
+      "id": "14",
+      "title": "Configurar ESLint y Prettier",
+      "completed": true
+    },
+    {
+      "id": "15",
+      "title": "Usar TypeScript en Vue",
+      "completed": true
+    },
+    {
+      "id": "16",
+      "title": "Manejar formularios complejos",
+      "completed": false
+    },
+    {
+      "id": "17",
+      "title": "Implementar paginación",
+      "completed": true
+    },
+    {
+      "id": "18",
+      "title": "Subir proyecto a producción",
+      "completed": false
+    },
+    {
+      "id": "19",
+      "title": "Configurar Docker",
+      "completed": false
+    },
+    {
+      "id": "20",
+      "title": "Documentar el proyecto",
+      "completed": true
+    },
+    {
+      "id": "e781",
+      "title": "otra cosa",
+      "completed": true
+    },
+    {
+      "id": "689a",
+      "title": "jajjaja",
+      "completed": false
+    },
+    {
+      "id": "de5f",
+      "title": "123",
+      "completed": false
+    }
+  ]
+}
